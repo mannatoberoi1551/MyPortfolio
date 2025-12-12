@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body{
+            background:#f5f7fa;
+            color:#333;
+        }
+
+        /* NAVBAR */
+        nav{
+            background:#2a62ff;
+            color:white;
+            padding:15px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            position:sticky;
+            top:0;
+            z-index:10;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:25px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        /* SECTIONS */
+        section{
+            padding:80px 60px;
+        }
+
+        /* HOME */
+        #home{
+            height:80vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            background:linear-gradient(135deg,#2a62ff,#4fa0ff);
+            color:white;
+        }
+        #home h1{ font-size:48px; }
+        .btn{
+            margin-top:25px;
+            padding:12px 24px;
+            background:white;
+            color:#2a62ff;
+            border-radius:6px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        /* ABOUT */
+        #about{
+            background:white;
+        }
+        #about p{
+            width:70%;
+            margin:auto;
+            font-size:18px;
+            line-height:1.6;
+        }
+
+        /* PROJECTS */
+        #projects{
+            background:#eef3ff;
+        }
+        .project-card{
+            background:white;
+            padding:20px;
+            margin:20px auto;
+            border-radius:10px;
+            width:70%;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* SKILLS PAGE */
+        #skills{
+            background:#fff7f0;
+        }
+        .skill{
+            background:white;
+            padding:20px;
+            margin:15px auto;
+            width:70%;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* CONTACT */
+        #contact{
+            text-align:center;
+        }
+        #contact a{
+            margin:10px;
+            padding:12px 18px;
+            background:#2a62ff;
+            border-radius:6px;
+            text-decoration:none;
+            color:white;
+            display:inline-block;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#ddd;
+            margin-top:30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <h2>MyPortfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>  <!-- 🔥 2nd PAGE LINK -->
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <section id="home">
+        <h1>Hello, I'm Mannat Oberoi</h1>
+        <p>Student | Developer | Designer</p>
+        <a href="#about" class="btn">Explore More</a>
+    </section>
+
+    <!-- ABOUT PAGE -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate student who loves creating websites and learning technology.
+   
+        </p>
+    </section>
+
+    <!-- PROJECTS PAGE -->
+    <section id="projects">
+        <h2 style="text-align:center;">My Projects</h2>
+
+        <div class="project-card">
+            <h3>Project 1: Web Design</h3>
+            <p>A modern and clean website created with HTML & CSS.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 2: Portfolio</h3>
+            <p>A single-page portfolio with multiple linked sections.</p>
+        </div>
+    </section>
+
+    <!-- ⭐ SECOND PAGE → SKILLS -->
+    <section id="skills">
+        <h2 style="text-align:center;">My Skills</h2>
+
+        <div class="skill">
+            <h3>HTML & CSS</h3>
+            <p>Can build beautiful and responsive websites.</p>
+        </div>
+
+        <div class="skill">
+            <h3>JavaScript</h3>
+            <p>Able to create interactive and dynamic sites.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Designing</h3>
+            <p>Basic UI/UX and graphics creativity.</p>
+        </div>
+
+        <a href="#home" class="btn" style="display:block; width:160px; margin:30px auto; text-align:center;">
+            Back to Top
+        </a>
+    </section>
+
+    <!-- CONTACT PAGE -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <a href="https://www.instagram.com" target="_blank">Instagram</a>
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+        <a href="#home">Back to Top</a>
+    </section>
+
+    <footer>
+        <p>© 2025 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
